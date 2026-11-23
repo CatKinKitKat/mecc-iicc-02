@@ -1,0 +1,9 @@
+Os alunos devem submeter um documento em PDF cujo nome deverá ser <primeiro-nome>-<ultimo-nome>-<numero-de-aluno-da-UPBeja>-IICC-2, contendo as seguintes secções:
+
+Identificação
+Ferramentas e Recursos de Organização
+Ferramentas e Recursos de Produtividade
+Ferramentas e Recursos de Second Brain
+Lista de Revistas de Cibersegurança da ACM Digital Library
+Lista de Revistas de Cibersegurança da IEEE Xplore
+O documento deverá ter uma capa e um índice e não deverá exceder 12 páginas
