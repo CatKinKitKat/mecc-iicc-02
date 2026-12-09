@@ -7,11 +7,11 @@ Ferramentas e Recursos de Cibersegurança.
 XeLaTeX (UTF-8, sem `inputenc`/`fontenc`):
 
 ```sh
-xelatex -interaction=nonstopmode -halt-on-error main.tex
-xelatex -interaction=nonstopmode -halt-on-error main.tex
+xelatex -interaction=nonstopmode -halt-on-error -jobname=Goncalo-Amaro-17440-IICC-2 main.tex
+xelatex -interaction=nonstopmode -halt-on-error -jobname=Goncalo-Amaro-17440-IICC-2 main.tex
 ```
 
-O PDF é `main.pdf` (5 páginas: capa, índice, corpo e duas figuras).
+O PDF de entrega é `Goncalo-Amaro-17440-IICC-2.pdf` (5 páginas: capa, índice, corpo e duas figuras).
 
 ## Ficheiros
 
