@@ -1,0 +1,114 @@
+% XeLaTeX (XeTeX) — UTF-8 safe
+% Atividade 02: IICC — Ferramentas e Recursos de Cibersegurança
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[portuguese]{babel}
+\usepackage{graphicx}
+\usepackage{geometry}
+\geometry{margin=2.5cm}
+\usepackage{hyperref}
+
+\title{Ferramentas e Recursos de Cibersegurança}
+\author{Gonçalo Candeias Amaro}
+\date{2026}
+
+\begin{document}
+
+\begin{titlepage}
+  \thispagestyle{empty}
+  \centering
+  \vspace*{1.0cm}
+  \includegraphics[width=0.30\textwidth]{ipbeja_logo.png}\par
+  \vspace{1.2cm}
+  {\large Instituto Politécnico de Beja\par}
+  {\large Escola Superior de Tecnologia e Gestão\par}
+  {\large Mestrado em Engenharia de Cibersegurança e Cibercrime\par}
+  \vspace{0.8cm}
+  {\large Introdução à Investigação e Comunicação em Ciência (IICC)\par}
+  \vfill
+  {\LARGE\bfseries Ferramentas e Recursos de Cibersegurança\par}
+  \vspace{0.5cm}
+  {\large Actividade 02 -- IICC\par}
+  \vfill
+  {\large Gonçalo Candeias Amaro\par}
+  \vspace{0.5cm}
+  {\large Beja\par}
+  {\large 2026\par}
+\end{titlepage}
+
+\tableofcontents
+\newpage
+
+\section{Identificação}
+\begin{itemize}
+  \item \textbf{Nome:} Gonçalo Amaro
+  \item \textbf{Número de aluno:} 17440
+  \item \textbf{ORCID:} 0009-0006-6643-7047
+  \item \textbf{CienciaID:} 8F18-1CD5-CBF7
+  \item \textbf{Site:} \url{https://catkinkitkat.github.io/}
+  \item \textbf{ResearchGate:} \url{https://www.researchgate.net/profile/Goncalo-Amaro-4?ev=hdr_xprf}
+  \item \textbf{Academia.Edu:} \url{https://ipbeja.academia.edu/catkinkitkat}
+\end{itemize}
+
+\section{Ferramentas e Recursos de Organização}
+
+Uso principalmente Linux e o ecossistema Apple (iOS e macOS); tenho também conta nos três maiores fornecedores de cloud para consumidores. Por isso, tento usar ferramentas que tirem partido da conta institucional sem perder flexibilidade.
+
+Para a organização pessoal e semiprofissional (tudo exceto reuniões e aulas partilhadas), uso o Google Calendar e o Gmail; para a organização profissional, uso o Outlook Calendar e o Outlook, com login institucional. Os formatos são padronizados em .ical e as contas têm conexões e integrações, incluindo com o Apple Mail e o Apple Calendar. Consigo gerir tudo pelas apps predefinidas em iOS e macOS e pelos ecossistemas de GNOME ou KDE em Linux.
+
+Uso as clouds quase como um protocolo S3: iCloud, Google Drive e OneDrive, num espectro entre pessoal e profissional, ou para sincronizar ferramentas como o Obsidian.
+
+Para artigos, uso o Zotero e o seu conector.
+
+\section{Ferramentas e Recursos de Produtividade}
+
+Uso um conjunto de apps e plataformas, do Zotero para catalogar e guardar PDF de artigos ao Markdown para rascunhos. Uso esporadicamente o Google Docs para colaborar com elementos menos técnicos e entro ``a pés juntos'' com LaTeX.
+
+Quando o uso de LaTeX é o dito ``puro e duro'', uso o VSCode/VSCodium com os plugins LaTeX Workshop e LaTeX Utilities, que transformam o IDE em algo que rivaliza um pouco com o Overleaf e tiram partido das distribuições de LaTeX dos sistemas:
+
+\begin{itemize}
+  \item TeX Live em Linux
+  \item MacTeX em macOS
+  \item MiKTeX em Windows
+\end{itemize}
+
+Já desenvolvi e partilhei templates que seguem os padrões do IPBeja. O de relatório tem um script para usar com o Pandoc e transformar Markdown em PDF com o template escolar, quando o formato é académico e o tempo é curto:
+
+\begin{itemize}
+  \item \href{https://www.overleaf.com/latex/templates/simple-ipbeja-report/zvvfgqvcgtrz}{Simple IPBeja Report} -- \href{https://github.com/CatKinKitKat/mecc-report-template}{mecc-report-template}
+  \item \href{https://www.overleaf.com/latex/templates/simple-estig-ipbeja-presentation/gmvhddnjprxn}{Simple ESTIG IPBeja Presentation} -- \href{https://github.com/CatKinKitKat/mecc-beamer-template}{mecc-beamer-template}
+\end{itemize}
+
+\section{Ferramentas e Recursos de Second Brain}
+
+Como referi, uso o Obsidian como second brain; já o conhecia, usa Markdown ``as God himself intended'' e tem uma vasta gama de plugins, como o google-drive-sync, para sincronizar notas no Google Drive. Também funciona em iOS.
+
+\section{Lista de Revistas de Cibersegurança da ACM Digital Library}
+
+\textbf{Pesquisa:} [Full Text: cybersecurity] OR [Full Text: cyber security] AND [E-Publication Date: (01/01/2025 TO 12/31/2026)]
+
+\textbf{Filtros aplicados:} Magazines, 2025-2026
+
+\url{https://dl.acm.org/action/doSearch?fillQuickSearch=false&target=advanced&expand=dl&AfterMonth=1&AfterYear=2025&BeforeMonth=12&BeforeYear=2026&AllField=Fulltext%3A%28Cybersecurity%29+OR+Fulltext%3A%28Cyber+security%29&startPage=&ConceptID=118231}
+
+\begin{figure}[h]
+  \centering
+  \includegraphics[width=0.9\textwidth]{acm_digital_library.png}
+  \caption{Resultado da pesquisa na ACM Digital Library}
+\end{figure}
+
+\section{Lista de Revistas de Cibersegurança da IEEE Xplore}
+
+\textbf{Pesquisa:} ("Full Text Only":Cybersecurity) OR ("Full Text Only":Cyber security)
+
+\textbf{Filtros aplicados:} Magazines, 2025-2027
+
+\url{https://ieeexplore.ieee.org/search/searchresult.jsp?action=search&newsearch=true&matchBoolean=true&queryText=(%22Full%20Text%20Only%22:Cybersecurity)%20OR%20(%22Full%20Text%20Only%22:Cyber%20security)&ranges=2025_2027_Year}
+
+\begin{figure}[h]
+  \centering
+  \includegraphics[width=0.9\textwidth]{ieee_xplore.png}
+  \caption{Resultado da pesquisa no IEEE Xplore}
+\end{figure}
+
+\end{document}

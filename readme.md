@@ -1,12 +1,28 @@
-Build:
+# IICC — Atividade 02
+
+Ferramentas e Recursos de Cibersegurança.
+
+## Compilação
+
+XeLaTeX (UTF-8, sem `inputenc`/`fontenc`):
 
 ```sh
-cd /Users/gonca/IPBeja/Templates/mecc-report-template
-./build-report.sh /Users/gonca/IPBeja/IICC/02/Goncalo-Amaro-17440-IICC-2.md /Users/gonca/IPBeja/IICC/02/Goncalo-Amaro-17440-IICC-2.pdf
+xelatex -interaction=nonstopmode -halt-on-error main.tex
+xelatex -interaction=nonstopmode -halt-on-error main.tex
 ```
 
-O template gera capa e indice automaticamente.
+O PDF é `main.pdf` (5 páginas: capa, índice, corpo e duas figuras).
 
-Usei AI para corrigir o markdown para funcionar no template LaTeX do Pandoc.
+## Ficheiros
 
-https://github.com/CatKinKitKat/mecc-report-template
+- `main.tex` — documento fonte
+- `main.pdf` — PDF gerado
+- `ipbeja_logo.png` — logótipo institucional na capa
+- `acm_digital_library.png`, `ieee_xplore.png` — capturas das pesquisas
+- `desc.txt` — enunciado da atividade
+
+## Notas
+
+Substituído o antigo fluxo Pandoc/Markdown (que produzia um PDF mal estruturado,
+com índice e listas de figuras/tabelas vazias). O documento agora é LaTeX puro,
+com capa e índice, e não excede o limite de 12 páginas.
